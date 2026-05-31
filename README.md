@@ -1,8 +1,8 @@
-# hey, I'm schmug 👋
+# hi, schmug.
 
 I don't know how to code. I just argue with Claude until I run out of quota.
 
-Turns out that's enough to ship things — mostly **cyber**, some **sovereign-data** ideas, and **consulting** on the side → **[cortech.online](https://cortech.online)**
+Turns out that's enough to ship things that look like they work — mostly **cyber**, some **sovereign-data** ideas, and **consulting** on the side → **[cortech.online](https://cortech.online)**
 
 ### Things I've argued into existence
 
